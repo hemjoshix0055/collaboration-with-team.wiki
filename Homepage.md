@@ -21,3 +21,4 @@ random_thought = random.choice([
 print(f"\n🤖 AI says: {random_thought}")
 
 input("\nPress Enter to exit before I embarrass myself more... 😅")
+enjoy the game
